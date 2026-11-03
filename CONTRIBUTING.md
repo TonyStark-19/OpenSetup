@@ -6,7 +6,7 @@ Whether you're submitting a new setup guide, improving an existing one, fixing b
 
 ---
 
-# 📖 Before You Begin
+## 📖 Before You Begin
 
 Before contributing, please:
 
@@ -17,7 +17,7 @@ Before contributing, please:
 
 ---
 
-# 📝 Contributing a Setup Guide
+## 📝 Contributing a Setup Guide
 
 The easiest way to contribute is directly through the **Contribute** page on OpenSetup.
 
@@ -38,10 +38,12 @@ Fill out the submission form with the following details.
 
 Currently supported categories are:
 
-- Frontend
-- Backend
-- Fullstack
-- Devops
+| Category | Description |
+|---|---|
+| Frontend | Technologies and tools used to build user interfaces and client-side applications. |
+| Backend | Server-side logic, APIs, databases, and application functionality. |
+| Fullstack | Technologies and tools covering both frontend and backend development. |
+| Devops | Tools and practices for deployment, automation, CI/CD, and infrastructure management. |
 
 ---
 
@@ -58,7 +60,7 @@ Choose the category type that best describes your guide.
 
 ---
 
-# 📄 Guide Format
+## 📄 Guide Format
 
 Before writing your guide, download and review the provided **`setup_template.md`**.
 
@@ -68,7 +70,7 @@ Following the template significantly increases the chances of your guide being a
 
 ---
 
-# ✅ Review Process
+## ✅ Review Process
 
 After submitting your guide:
 
@@ -89,7 +91,7 @@ The goal is to maintain a consistently high-quality collection of setup guides f
 
 ---
 
-# 💡 Improving OpenSetup
+## 💡 Improving OpenSetup
 
 Contributions are not limited to setup guides.
 
@@ -111,7 +113,7 @@ If the proposal aligns with the project's direction and is worth pursuing, it wi
 
 ---
 
-# 💻 Coding Standards
+## 💻 Coding Standards
 
 OpenSetup follows modern development practices to keep the codebase clean, maintainable, and scalable.
 
@@ -132,7 +134,7 @@ Please match the existing coding style and best practices used throughout the pr
 
 ---
 
-# 🚀 Pull Requests
+## 🚀 Pull Requests
 
 Before opening a Pull Request, make sure you have:
 
@@ -144,7 +146,7 @@ Before opening a Pull Request, make sure you have:
 
 ---
 
-# ❤️ Thank You
+## ❤️ Thank You
 
 Every guide, suggestion, bug report, and pull request helps improve OpenSetup for the entire developer community.
 
