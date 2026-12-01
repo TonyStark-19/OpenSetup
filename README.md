@@ -27,7 +27,7 @@
 
 ---
 
-# 🚀 What is OpenSetup?
+## 🚀 What is OpenSetup?
 
 **OpenSetup** is a community-driven platform where developers can discover, share, and request complete development environment setup guides.
 
@@ -37,7 +37,7 @@ The platform is built with a focus on simplicity, clean UI, community contributi
 
 ---
 
-# 📸 Preview
+## 📸 Preview
 
 > 🌙 Dark Theme
 
@@ -51,13 +51,13 @@ The platform is built with a focus on simplicity, clean UI, community contributi
 
 ---
 
-# 🌐 Live Demo
+## 🌐 Live Demo
 
 The project is live and can be viewed here: [OpenSetup](https://open-setup.vercel.app)
 
 ---
 
-# ✨ Why OpenSetup?
+## ✨ Why OpenSetup?
 
 Setting up a development environment is often one of the biggest hurdles for developers.
 
@@ -92,7 +92,7 @@ OpenSetup aims to solve this by creating a centralized platform where developers
 | Modern UI & Animations | Clean, responsive interface with smooth transitions and an intuitive user experience. |
 ---
 
-# 🛠️ Complete Tech Stack
+## 🛠️ Complete Tech Stack
 
 | Technology | Purpose |
 |------------|---------|
@@ -125,9 +125,9 @@ OpenSetup aims to solve this by creating a centralized platform where developers
 
 ---
 
-# ⚙️ Installation
+## ⚙️ Installation
 
-## 1️⃣ Clone the Repository
+### 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/TonyStark-19/OpenSetup.git
@@ -137,7 +137,7 @@ cd OpenSetup
 
 ---
 
-## 2️⃣ Frontend Setup
+### 2️⃣ Frontend Setup
 
 Navigate to the frontend directory:
 
@@ -167,7 +167,7 @@ http://localhost:5173
 
 ---
 
-## 3️⃣ Backend Setup
+### 3️⃣ Backend Setup
 
 Open another terminal and navigate to the backend directory:
 
@@ -227,7 +227,7 @@ Please read our **[Contributing Guidelines](CONTRIBUTING.md)** before getting st
 
 ---
 
-# 💡 Inspiration
+## 💡 Inspiration
 
 OpenSetup was born from a common challenge every developer faces—setting up development environments.
 
@@ -237,7 +237,7 @@ The goal of OpenSetup is to bring these resources together into a single communi
 
 ---
 
-# 🙌 Acknowledgements
+## 🙌 Acknowledgements
 
 A huge thank you to:
 
@@ -248,7 +248,7 @@ A huge thank you to:
 
 ---
 
-# 📄 License
+## 📄 License
 
 This project is licensed under the **MIT License**.
 
@@ -256,7 +256,7 @@ Feel free to use, modify, and contribute while respecting the license terms.
 
 ---
 
-# 🙌 Thanks for Visiting
+## 🙌 Thanks for Visiting
 
 Thank you for checking out **OpenSetup**!
 
